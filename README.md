@@ -1,4 +1,8 @@
 # Real-Time Edge AI Hand Sign Detection with On-Device Continual Learning
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-Tasks_API-0097A7)
 
 A 100% local, zero-cloud hand sign detection and classification system built for Edge AI. It uses a two-stage landmark pipeline to detect hand gestures in real time on a standard 720p webcam and includes an interactive dataset builder that lets users add new signs and retrain the model on-device in seconds using CUDA.
 
